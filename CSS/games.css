@@ -1,0 +1,13 @@
+
+@charset "UTF-8";
+
+footer {
+   position: absolute;
+   bottom: -150px;
+}
+
+span{
+   width: 100vw;
+   height: 1px;
+   background-color: var(--Cor_Das_Barras);
+}

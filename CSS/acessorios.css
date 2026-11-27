@@ -1,0 +1,97 @@
+
+@charset "UTF-8";
+
+:root {
+    --Cor_Da_Fonte_Do_Menu: #7ed957;
+    --Cor_Do_Card_Dos_Produtos: #c8d1d9;
+    --Cor_De_Fundo_Do_Botao_De_Compra: #7ed957;
+}
+
+nav {
+    width: 100%;
+    height: auto;
+    background-color: var(--Cor_Das_Barras);
+    position: absolute;
+    top: 0px;
+    left: 0px;
+    font-size: 20px;
+    color: var(--Cor_Da_Fonte_Do_Menu);
+}
+
+ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+a {
+    text-decoration: none;
+} 
+
+li {
+    list-style-type: none;
+    color: var(--Cor_Da_Fonte_Do_Menu);
+}
+
+h1 {
+    position: absolute;
+    top: 100px;
+}
+
+.Secao_De_Produtos {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 40px;
+    width: auto;
+    height: auto;
+    padding: 30px;
+    position: absolute;
+    top: 200px;
+}
+
+.Card_Do_Produto {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 10px;
+    width: auto;
+    height: auto;
+    background-color: var(--Cor_Do_Card_Dos_Produtos);
+    padding: 20px;
+    border-radius: 30px;
+}
+
+.Imagem_Do_Produto {
+    width: 300px;
+    height: 300px;
+    margin: auto;
+}
+
+button.Botao_De_Compra{
+    width: auto;
+    height: auto;
+    background-color: var(--Cor_De_Fundo_Do_Botao_De_Compra);
+    font-size: 20px;
+    padding: 10px;
+    border-radius: 0px;
+    margin: auto;
+}
+
+footer {
+    background-color: var(--Cor_Das_Barras);
+    width: 100vw;
+    height: auto;
+    font-size: 20px;
+    padding: 20px;
+    margin-bottom: -1380px;
+}
+
+span{
+   width: 100vw;
+   height: 1px;
+   background-color: var(--Cor_Das_Barras);
+}
+

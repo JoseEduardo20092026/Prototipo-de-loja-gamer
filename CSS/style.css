@@ -1,0 +1,57 @@
+
+@charset "UTF-8";
+
+:root {
+    --Cor_De_Fundo: rgb(275, 275, 275);
+    --Cor_De_Fundo_Do_Botao: #ffde59;
+    --Sombra_Padrao: rgba(0, 0, 0, 0.3);
+    --Cor_Das_Barras: #004aad;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    font-weight: bold;
+    text-shadow: 3px 3px 3px var(--Sombra_Padrao);
+}
+
+main {
+    width: auto;
+    height: auto;
+}
+
+button {
+    background-color: var(--Cor_De_Fundo_Do_Botao);
+    font-size: 20px;
+    padding: 10px;
+    border-radius: 30px;
+    box-shadow: 3px 3px 3px var(--Sombra_Padrao);
+    margin-left: 40%;
+}
+
+footer {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap:30px;
+    width: 100vw;
+    height: auto;
+    position: absolute;
+    bottom: 42px;
+    font-size: 20px;
+    background-color: var(--Cor_Das_Barras);
+    padding: 20px;
+}
+
+

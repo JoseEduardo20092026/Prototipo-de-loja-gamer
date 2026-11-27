@@ -1,0 +1,77 @@
+
+:root {
+    --Cor_De_Fundo_Da_Tela_De_Login: #5170ff;
+    --Cor_De_Fundo_Do_Formulario: #ffffff;
+    --Cor_De_Fundo_Do_Input: #c8d1d9;
+    --Cor_De_Fundo_Do_Botao_De_Enviar: #7ed957;
+}
+
+body {
+    background-color: var(--Cor_De_Fundo_Da_Tela_De_Login);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: auto;
+    height: auto;
+    background-color: var(--Cor_De_Fundo_Do_Formulario);
+    padding: 30px;
+    font-size: 30px;
+}
+
+label {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 30px;
+}
+
+input {
+    width: auto;
+    height: auto;
+    padding: 10px;
+}
+
+.Foto_De_Perfil {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    width: 190px;
+    height: 190px;
+    border-radius: 50%;
+    background-color: var(--Cor_De_Fundo_Do_Input);
+    overflow: hidden;
+
+}
+
+#Preview {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: none;
+    border: none;
+    outline: none;
+}
+
+#Foto {
+    display: none;
+}
+
+h1 {
+    position: absolute;
+    top: 20px;
+}
+
+#Botao_De_Enviar {
+    width: auto;
+    height: auto;
+    font-size: 20px;
+    padding: 10px;
+    background-color: var(--Cor_De_Fundo_Do_Botao_De_Enviar);
+}

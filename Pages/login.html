@@ -1,0 +1,39 @@
+<!DOCTYPE html/>
+<html lang = "pt-br">
+    <head>
+        <meta charset = "UTF-8"/>
+        <meta name = "viewport" content = "width = device-width, initial-scale = 1.0"/>
+        <title>Login</title>
+        <link rel = "stylesheet" type = "text/css" href = "../CSS/style.css"/>
+        <link rel = "stylesheet" type = "text/css" href = "../CSS/acessorios.css"/>
+        <link rel = "stylesheet" type = "text/css" href = "../CSS/login.css"/>
+        <script src = "../JS/login.js" defer></script>
+    </head>
+    <body>
+        <manin>
+          
+            <form method  = "post" enctype = "multipart/form-data" id = "Formulario">
+                <label for = "Nome">Digite seu nome e sobrenome 
+                    <input type = "text" id = "Nome" placeholder = "Digite seu nome completo"/>
+                </label>
+
+                <label for = "CPF">Digite seu CPF
+                    <input type = "text" id= "CPF" placeholder = "000.000.000-00" maxlength = "14"/>
+                </label>   
+
+                <label for = "Data_De_Nascimento">  Informe sua data de nascimento
+                    <input type = "date" id = "Data_De_Nascimento"/>
+                </label>
+       
+                <label>Foto de perfil</label>
+                <label for = "Foto" class = "Foto_De_Perfil">
+                    <img src = "" id = "Preview" alt = "Prévia da foto"/>
+                    <input type = "file" id = "Foto" accept = "image/*"/>
+                    <h1 Id = "Mais">+</h1>
+                </label>
+
+                <input type = "submit" id = "Botao_De_Enviar" value = "Enviar"/>
+            </form>
+        </manin>
+    </body>
+</html>
